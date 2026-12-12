@@ -5,6 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Vicenzo Cioato | Dev Fullstack</title>
+    <meta name="description" content="Portfólio de Vicenzo Cioato, desenvolvedor fullstack e estudante de Análise e Desenvolvimento de Sistemas no IFRS Bento Gonçalves.">
+    <meta name="theme-color" content="#0d0d0d">
+    <script>document.documentElement.classList.add("js")</script>
     <link rel="stylesheet" href="src/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
         integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
@@ -12,29 +15,28 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
         integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
 </head>
 
 <body>
+    <div id="progress" aria-hidden="true"></div>
     <div id="cursor"></div>
 
     <div class="sidebar">
-        <span class="pag"></span>
-        <span class="pag"></span>
-        <span class="pag"></span>
-        <span class="pag"></span>
-        <span class="pag"></span>
-    </div>
+        <a class="pag" href="#comeco" aria-label="Início"></a>
+        <a class="pag" href="#skills" aria-label="Tecnologias"></a>
+        <a class="pag" href="#destaques" aria-label="Projetos"></a>
+        <a class="pag" href="#timeline" aria-label="Trajetória"></a>
+        <a class="pag" href="#experiencia" aria-label="Experiência"></a>
+        <a class="pag" href="#redes" aria-label="Contatos"></a>
+        </div>
 
 
-    <svg id="Meusvg">
-        <circle id="svg" cx="50" cy="50" r="40" stroke="white" stroke-width="4" fill="none" />
-    </svg>
+    <div id="ring"></div>
 
     <header>
         <a href="#comeco" class="head">
@@ -62,11 +64,11 @@
     <section id="comeco">
         <div id="conteudo">
             <aside>
-                <p class="adj">PROGRAMADOR,</p>
-                <p class="adj">FULLSTACK,</p>
-                <p class="adj">ESTUDANTE.</p>
-                <p>Me chamo Vicenzo de Souza Cioato, tenho 17 anos e sou aluno do IFRS <i>campus</i> Bento Gonçalves,
-                    pelo curso de técnico em informática para internet.</p>
+                <p class="adj"><span>PROGRAMADOR,</span></p>
+                <p class="adj"><span>FULLSTACK,</span></p>
+                <p class="adj"><span>ESTUDANTE.</span></p>
+                <p>Me chamo Vicenzo de Souza Cioato e sou aluno do IFRS <i>campus</i> Bento Gonçalves,
+                    pelo curso Tecnólogo em Análise e Desenvolvimento de Sistemas.</p>
                 <a class="dwl" href="Currículo - Vicenzo Cioato.pdf" download>Gerar CV</a>
             </aside>
 
@@ -74,7 +76,7 @@
 
         </div>
     </section>
-    <section id="skills" data-aos="zoom-in" data-aos-duration="1200">
+    <section id="skills">
         <div class="titulo" style="color: white;">Stack</div>
 
 
@@ -126,13 +128,13 @@
 
     </section>
 
-    <section id="destaques" data-aos="zoom-in" data-aos-duration="1200">
+    <section id="destaques">
         <div class="titulo" id="title">Alguns projetos</div>
 
         <div class="container-projetos">
             <div class="projeto">
                 <a href="https://vicenzocioato.github.io/xmb-ps3/">
-                    <img src="src/ps3.webp" id="ps3" alt="">
+                    <img src="src/ps3.webp" id="ps3" alt="Interface XMB do PS3 recriada para a web">
                     <label for="ps3">XMB</label>
                     <p>Recriação da interface do PS3 utilizando HTML, CSS e JS.</p>
                 </a>
@@ -140,7 +142,7 @@
 
             <div class="projeto">
                 <a href="https://vicenzocioato.github.io/alcatraz---remake/">
-                    <img src="src/alcatraz.webp" id="alcatraz" alt="">
+                    <img src="src/alcatraz.webp" id="alcatraz" alt="Versão virtual do jogo de tabuleiro Alcatraz">
                     <label for="alcatraz">Alcatraz</label>
                     <p>Versão virtual do jogo de tabuleiro "alcatraz".</p>
                 </a>
@@ -148,7 +150,7 @@
 
             <div class="projeto">
                 <a href="https://github.com/vicenzocioato/laravel-learning/">
-                    <img src="src/hdcevents.png" id="labirinto" alt="">
+                    <img src="src/hdcevents.png" id="labirinto" alt="Painel do sistema de gerenciamento de eventos">
                     <label for="labirinto">Gerenciamento de eventos</label>
                     <p>Sistema de gerenciamento de eventos utilizando Laravel e MySQL.</p>
                 </a>
@@ -156,7 +158,7 @@
 
             <div class="projeto">
                 <a href="https://github.com/vicenzocioato/imTV">
-                    <img src="src/imTV.png" id="temas" alt="">
+                    <img src="src/imTV.png" id="temas" alt="Tela do sistema de filmes imTV">
                     <label for="temas">imTV</label>
                     <p>Sistema de filmes com busca pelo id do IMDB, com sistema de comentários e lista de desejo.</p>
                 </a>
@@ -164,13 +166,13 @@
         </div>
     </section>
 
-    <section id="timeline" data-aos-duration="1200">
+    <section id="timeline">
         <div id="titletl" class="titulo">Trajetória</div>
         <div id="tl">
 
             <div class="linha"></div>
 
-            <div class="item esq" data-aos="fade-right">
+            <div class="item esq">
                 <div class="circulo"><i class="ri-code-s-slash-line"></i></div>
                 <div class="legenda">
                     <h3 class="titulo-item">Primeiros passos</h3>
@@ -179,7 +181,7 @@
                 <div class="ano-lado">2024</div>
             </div>
 
-            <div class="item dir" data-aos="fade-left">
+            <div class="item dir">
                 <div class="circulo"><i class="ri-database-2-line"></i></div>
                 <div class="legenda">
                     <h3 class="titulo-item">Back-end e modelagem</h3>
@@ -188,7 +190,7 @@
                 <div class="ano-lado">2025</div>
             </div>
 
-            <div class="item esq" data-aos="fade-right">
+            <div class="item esq">
                 <div class="circulo"><i class="ri-briefcase-line"></i></div>
                 <div class="legenda">
                     <h3 class="titulo-item">Primeiro estágio</h3>
@@ -240,7 +242,7 @@
         </aside>
     </section>
 
-    <section id="redes" class="img" data-aos-duration="1200">
+    <section id="redes" class="img">
         <div id="container">
             <div class="titulo center" id="ctt">CONTATOS</div>
             <label for="ctt">Fique à vontade para entrar em contato!</label>
@@ -255,10 +257,6 @@
     </section>
 
     <script src="src/script.js"></script>
-    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-    <script>
-        AOS.init(); 
-    </script>
 </body>
 
-</html>
+</html> 
